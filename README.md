@@ -14,7 +14,7 @@ B.Tech in Industrial & Production Engineering (GBPUAT) with hands-on experience 
 
 ### 📊 Featured Projects
 
-1. **[Supply Chain, Logistics & Fulfillment Control Center (Power BI)](./supply-chain-powerbi-dashboard)**  
+1. **[Supply Chain, Logistics & Fulfillment Control Center (Power BI)](https://github.com/Sandeepkumar274/supply-chain-powerbi-dashboard)**  
    3-page interactive dashboard analyzing ₹577.60K revenue, 5-day SLA fulfillment (43% vs. 85% target), carrier speed, supplier defect rates, and SKU stock health.
 
 2. **[Netflix User Base & Subscription Revenue Analysis (MySQL)](./netflix-sql-analysis)**  
